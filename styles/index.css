@@ -6,3 +6,91 @@
 	background-clip: text;
 	color: transparent;
 }
+#index-mission {
+	max-width: 45rem;
+	& p {
+		font-size: 1.1em;
+	}
+}
+#column-wrapper {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	/* column-gap: 16px; */
+	margin-bottom: 32px;
+}
+
+@media screen and (min-width: 768px) {
+	#column-left,
+	#homepageStatus {
+		/* max-width: 35rem; */
+		max-width: 50%;
+	}
+	#column-right {
+		/* max-width: 18rem; */
+		max-width: 45%;
+	}
+}
+
+@media screen and (min-width: 940px) {
+	#column-left,
+	#homepageStatus {
+		/* max-width: 35rem; */
+		max-width: 62%;
+	}
+	#column-right {
+		/* max-width: 18rem; */
+		max-width: 35%;
+	}
+}
+
+dt {
+	font-weight: 700;
+}
+dt::after {
+	content: ": ";
+}
+dd {
+	margin-bottom: 12px;
+}
+
+.mailing-list-banner {
+	margin: 32px 0;
+	border-radius: 12px;
+	padding: 16px;
+	/* background-color: var(--bg-dim); */
+	background: var(--bg-gradient-bg);
+}
+.mailing-list-form {
+	margin: 16px auto;
+	max-width: fit-content;
+}
+/* form */
+legend {
+	padding-left: unset;
+	padding-bottom: 12px;
+}
+fieldset {
+	padding: unset;
+	border: unset;
+}
+.textinput {
+	border: 1px solid var(--fg-gray);
+	border-radius: 8px;
+	padding: 7px;
+	background-color: var(--bg-light);
+}
+@media screen and (min-width: 480px) {
+	.textinput {
+		width: 21em;
+	}
+}
+.submit {
+	margin-left: 4px;
+	border: unset;
+	color: var(--bg-light);
+	/* background: var(--accent-gradient-bg); */
+	background: var(--palette-pink);
+	padding: 8px 12px;
+	border-radius: 8px;
+}

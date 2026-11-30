@@ -10,11 +10,7 @@ title: Projects | Trans Composers Project
 
 ### Call for Scores
 
-Forthcoming. We are finalizing concert dates, venues, and instrumentations for the concert series.
-
-### Fundraising
-
-Accepting tax-deductible donations via our fiscal sponsor, Wildflower Composers.
+Our call for scores opens in early December 2026, with calls available for the concerts below.
 
 ### Virtual Gathering
 
@@ -26,12 +22,10 @@ Information forthcoming.
 
 <h2 id="timeline" class="section-header">Timeline</h2>
 
-Call for Scores opens: ca. Sept. 15th, 2026
+NYC Concert: Feb. 21, 2027
 
-Review of scores complete by: Oct. 1st, 2026
+Philadelphia Concert: Feb. 26, 2027
 
-Trans Music Gathering: October (virtual)
-
-Chicago Concert: Spectrum Ensemble (March 2027)
+Chicago Concert with the Spectrum Ensemble: Mar. 2027
 
 </article>

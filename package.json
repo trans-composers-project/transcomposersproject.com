@@ -1,28 +1,31 @@
 {
-  "name": "transcomposersproject",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/trans-composers-project/transcomposersproject.com.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "module",
-  "bugs": {
-    "url": "https://github.com/trans-composers-project/transcomposersproject.com/issues"
-  },
-  "homepage": "https://github.com/trans-composers-project/transcomposersproject.com#readme",
-  "dependencies": {
-    "@11ty/eleventy": "^3.1.6",
-    "markdown-it-anchor": "^9.2.1"
-  },
-  "allowScripts": {
-    "fsevents@2.3.3": true
-  }
+	"name": "transcomposersproject",
+	"version": "1.0.0",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/trans-composers-project/transcomposersproject.com.git"
+	},
+	"keywords": [],
+	"author": "",
+	"license": "ISC",
+	"type": "module",
+	"bugs": {
+		"url": "https://github.com/trans-composers-project/transcomposersproject.com/issues"
+	},
+	"homepage": "https://github.com/trans-composers-project/transcomposersproject.com#readme",
+	"dependencies": {},
+	"allowScripts": {
+		"fsevents@2.3.3": true
+	},
+	"devDependencies": {
+		"@11ty/eleventy": "^3.1.6",
+		"@shopify/prettier-plugin-liquid": "^1.11.6",
+		"markdown-it-anchor": "^9.2.1",
+		"prettier": "^3.10.1"
+	}
 }

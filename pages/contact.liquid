@@ -1,0 +1,80 @@
+---
+title: Trans Composers Project | Contact
+description: Contact form for the Trans Composers Project
+---
+<link rel="stylesheet" type="text/css" href="/styles/onecolumn.css" />
+
+<h2 class="sectionHeader">Contact</h2>
+
+<p>
+    We’d love to hear from you! Whether you have an exciting idea to share, are interested in
+    collaboration, have feedback for our team, or simply want to learn more about what we do, we’re
+    always happy to connect.
+</p>
+
+<p>
+    TCP can be reached via email at
+    <a href="mailto:trans.composers.project@gmail.com">trans.composers.project@gmail.com</a>, or on
+    Instagram at
+    <a href="https://www.instagram.com/trans.composers.project/">@trans.composers.project</a>.
+</p>
+<p>
+    For up to date information, please see our
+    <a href="/calls-for-scores">calls for scores</a> and <a href="/">upcoming events</a>, and sign
+    up for our <a href="/#mailing-list">mailing list</a>!
+</p>
+
+{%- comment %}
+    NOTE: will need <ul>/<li> styled! See R's website forms.css
+    Also /success doesn't exist: do we need anything there? R's site works fine w/ default Netlify response page
+{%- endcomment %}
+
+{%- comment %}
+    <form
+        name="contact"
+        action="/success"
+        method="POST"
+        data-netlify="true"
+    >
+        <fieldset>
+            <legend>Contact Us!</legend>
+            <ul>
+                <li>
+                    <input
+                        type="text"
+                        name="name"
+                        id="form-name"
+                        placeholder="Name (required)"
+                        class="textinput"
+                        required="true"
+                        aria-required="true"
+                    >
+                </li>
+                <li>
+                    <input
+                        type="email"
+                        name="email"
+                        id="form-email"
+                        placeholder="Email (required)"
+                        class="textinput"
+                        required="true"
+                        aria-required="true"
+                    >
+                </li>
+                <li>
+                    <input type="text" name="subject" id="form-subject" placeholder="Subject (optional)" class="textinput">
+                </li>
+                <li>
+                    <textarea
+                        name="message"
+                        id="form-story"
+                        placeholder="Message (required)"
+                        required="true"
+                        aria-required="true"
+                    ></textarea>
+                </li>
+                <li><input type="submit" value="Send" id="send-email"></li>
+            </ul>
+        </fieldset>
+    </form>
+{%- endcomment %}

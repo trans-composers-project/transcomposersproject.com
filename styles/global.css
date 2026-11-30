@@ -1,20 +1,31 @@
 /*
- * TODO: custom color for unclicked `<a>`
+ * TODO:
  * */
 
 @import url("https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap");
 
 :root {
 	--bg-light: hsl(230, 5%, 99%);
+	/* --bg-dim: hsl(230, 25%, 90%); */
 	--fg-dark: hsl(230, 3%, 18%);
 	--fg-gray: hsl(230, 3%, 60%);
 	--link-color: hsl(230, 100%, 45%);
+
+	/* palette*/
+	--palette-lilac: hsl(271 53.3% 82.4%);
+	--palette-pink: hsl(316 58.8% 66.7%);
+
 	--accent-gradient-bg: linear-gradient(
 		to right,
-		#eb79c5,
-		#6a81f0
-		/* hsl(230 81.7% 88%), */
-		/* hsl(320 74% 88%) */
+		/* #eb79c5, */
+		hsl(320 74% 69.8%),
+		/* #6a81f0 */
+		hsl(230 81.7% 67.8%)
+	);
+	--bg-gradient-bg: linear-gradient(
+		to right,
+		hsl(320 45% 94%),
+		hsl(230 45% 94%)
 	);
 
 	/* size variables */
@@ -126,16 +137,125 @@ header {
 			text-decoration: none;
 		}
 	}
-
-	& nav {
-		margin-bottom: var(--inside-gradient-line-margin);
-		font-size: 1.1em;
-	}
 }
 
 @media screen and (max-width: 560px) {
 	header h1 {
 		font-size: 1.5em;
+	}
+}
+
+nav {
+	margin-bottom: var(--inside-gradient-line-margin);
+	font-size: 1.1em;
+
+	display: grid;
+	max-width: 620px;
+
+	> * {
+		/* grid-column-start: 1; */
+		grid-row-start: 1;
+		& a {
+			color: inherit !important;
+		}
+	}
+
+	& .dropdown {
+		/* text-decoration: underline; */
+		position: relative;
+		display: inline-block;
+	}
+
+	& .dropdown > img {
+		pointer-events: none;
+		margin-left: -4px;
+	}
+}
+
+/* hamburger menu */
+
+#header-row {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	/* align menu icon in center of button; fixes border too */
+	align-items: center;
+}
+
+@media (max-width: 560px) {
+	nav {
+		display: none;
+		& .dropdown {
+			> img {
+				display: none;
+			}
+		}
+		& .dropdown-content {
+			& .dropdown-item {
+				margin: 12px 0 12px 16px;
+			}
+		}
+	}
+}
+@media (min-width: 561px) {
+	nav {
+		& .dropdown-content {
+			/* background: var(--bg-gradient-bg); */
+			background: var(--bg-light);
+			filter: drop-shadow(2px 2px 1px var(--fg-gray));
+			/* border: 1px solid var(--fg-gray); */
+			padding: 8px 12px 8px 12px;
+			border-radius: 3px;
+			display: none;
+			position: absolute;
+			z-index: 1;
+			& .dropdown-item {
+				padding-bottom: 8px;
+				display: block;
+				position: relative;
+			}
+		}
+
+		& .menu-item {
+			&:hover,
+			&:focus,
+			&:focus-within {
+				> .dropdown-content {
+					display: block;
+				}
+			}
+		}
+	}
+	#hamburger {
+		display: none;
+	}
+}
+
+#hamburger {
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	outline: none;
+	overflow: hidden;
+	background-repeat: no-repeat;
+	padding: 0;
+	margin: 3px 0 0 0;
+	& img {
+		vertical-align: middle;
+	}
+}
+
+#hamburger:not(:hover),
+#hamburger:not(:active) {
+	background-color: transparent;
+}
+
+.show-menu {
+	display: flex;
+	flex-direction: column;
+	align-items: initial;
+	& .menu-item {
+		margin: 0 0 12px 0;
 	}
 }
 
@@ -201,74 +321,38 @@ nav a {
 	margin-right: 12px;
 }
 
-/* hamburger menu */
-
-#header-row {
-	display: flex;
-	flex-direction: row;
-	justify-content: space-between;
-	/* align menu icon in center of button; fixes border too */
-	align-items: center;
-}
-
-@media (max-width: 560px) {
-	nav {
-		display: none;
-	}
-}
-@media (min-width: 561px) {
-	#hamburger {
-		display: none;
-	}
-}
-
-#hamburger {
-	border: none;
-	border-radius: 4px;
-	cursor: pointer;
-	outline: none;
-	overflow: hidden;
-	background-repeat: no-repeat;
-	padding: 0;
-	margin: 3px 0 0 0;
-	& img {
-		vertical-align: middle;
-	}
-}
-
-#hamburger:not(:hover),
-#hamburger:not(:active) {
-	background-color: transparent;
-}
-
-.show-menu {
-	display: flex;
-	flex-direction: column;
-	align-items: end;
-	& .menu-item {
-		margin: 0 0 12px 0;
-	}
-}
-
-/* form */
-legend {
-	padding-left: unset;
-	padding-bottom: 12px;
-}
-fieldset {
-	padding: unset;
-	border: unset;
-}
-.textinput {
-	border: 1px solid var(--fg-gray);
-	border-radius: 3px;
-	padding: 3px;
-}
-.submit {
-	margin-left: 4px;
+.highlit-button {
+	font-size: 1rem;
+	margin: 0;
 	border: unset;
 	color: var(--bg-light);
 	background: var(--accent-gradient-bg);
-	padding: 4px 8px;
-	border-radius: 3px;
+	padding: 5px 8px;
+	border-radius: 4px;
+}
+
+/* media */
+.headshot {
+	/* margin: 4px 8px 8px 0; */
+	/* float: left; */
+	border-radius: 6px;
+	max-width: 128px;
+	height: auto;
+	aspect-ratio: 1;
+}
+
+.group-shot-3-2 {
+	border-radius: 6px;
+	max-width: 341px;
+	height: auto;
+	aspect-ratio: 3 / 2;
+}
+
+@media screen and (min-width: 480px) {
+	.headshot {
+		max-width: 192px;
+	}
+	.group-shot-3-2 {
+		max-width: 512px;
+	}
 }

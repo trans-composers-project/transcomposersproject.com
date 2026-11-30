@@ -1,0 +1,5 @@
+# https://stackoverflow.com/a/74240038
+# ignore everything
+/**/*.*
+# *don't* ignore liquid files
+!**/*.liquid

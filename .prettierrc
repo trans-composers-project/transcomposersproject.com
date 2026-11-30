@@ -1,5 +1,7 @@
 {
-	"useTabs": false,
+    "plugins": ["@shopify/prettier-plugin-liquid"],
+    "useTabs": false,
     "tabWidth": 4,
-	"proseWrap": "preserve"
+    "proseWrap": "preserve",
+    "printWidth": 100
 }
