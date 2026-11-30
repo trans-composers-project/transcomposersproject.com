@@ -54,6 +54,7 @@ dd {
 	margin-bottom: 12px;
 }
 
+/* mailing list */
 .mailing-list-banner {
 	margin: 32px 0;
 	border-radius: 12px;
@@ -65,7 +66,6 @@ dd {
 	margin: 16px auto;
 	max-width: fit-content;
 }
-/* form */
 legend {
 	padding-left: unset;
 	padding-bottom: 12px;
@@ -73,24 +73,25 @@ legend {
 fieldset {
 	padding: unset;
 	border: unset;
+	color: #000;
+}
+.mailing-list-fields {
+	display: flex; /* needed for textinput to grow to fill space */
 }
 .textinput {
+	background-color: var(--bg-light);
 	border: 1px solid var(--fg-gray);
 	border-radius: 8px;
 	padding: 7px;
-	background-color: var(--bg-light);
-}
-@media screen and (min-width: 480px) {
-	.textinput {
-		width: 21em;
-	}
+	flex: 1; /* makes textinput grow to fill space; bounded by fieldset */
 }
 .submit {
 	margin-left: 4px;
 	border: unset;
-	color: var(--bg-light);
+	color: #fff;
+	/* color: var(--bg-light); */
 	/* background: var(--accent-gradient-bg); */
-	background: var(--palette-pink);
+	background: var(--palette-pink-sat);
 	padding: 8px 12px;
 	border-radius: 8px;
 }

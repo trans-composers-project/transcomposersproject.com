@@ -14,6 +14,7 @@
 	/* palette*/
 	--palette-lilac: hsl(271 53.3% 82.4%);
 	--palette-pink: hsl(316 58.8% 66.7%);
+	--palette-pink-sat: hsl(316 66% 66%);
 
 	--accent-gradient-bg: linear-gradient(
 		to right,
@@ -37,7 +38,7 @@
 	--inside-gradient-line-margin: 14px;
 	--header-footer-border-thickness: 3px;
 	/* breakpoints */
-	--menu-breakpoint-width: 560px;
+	/* --menu-breakpoint-width: 620px; */
 
 	/* fonts */
 	--body-font: "Atkinson Hyperlegible", "Helvetica", sans-serif;
@@ -139,7 +140,7 @@ header {
 	}
 }
 
-@media screen and (max-width: 560px) {
+@media (max-width: 620px) {
 	header h1 {
 		font-size: 1.5em;
 	}
@@ -149,14 +150,17 @@ nav {
 	margin-bottom: var(--inside-gradient-line-margin);
 	font-size: 1.1em;
 
-	display: grid;
+	display: none;
 	max-width: 620px;
 
 	> * {
-		/* grid-column-start: 1; */
-		grid-row-start: 1;
 		& a {
 			color: inherit !important;
+		}
+	}
+	& .dropdown-content {
+		& .dropdown-item {
+			padding: 12px 0 4px 16px;
 		}
 	}
 
@@ -169,6 +173,7 @@ nav {
 	& .dropdown > img {
 		pointer-events: none;
 		margin-left: -4px;
+		display: none;
 	}
 }
 
@@ -182,23 +187,35 @@ nav {
 	align-items: center;
 }
 
-@media (max-width: 560px) {
+/* @media (max-width: 620px) { */
+/* 	nav { */
+/* 		display: none; */
+/* 		& .dropdown { */
+/* 			> img { */
+/* 				display: none; */
+/* 			} */
+/* 		} */
+/* 		& .dropdown-content { */
+/* 			& .dropdown-item { */
+/* 				margin: 12px 0 12px 16px; */
+/* 			} */
+/* 		} */
+/* 	} */
+/* } */
+
+/* desktop menu only if both wide enough *and* has convenient hover option */
+@media (min-width: 621px) and (hover: hover) {
 	nav {
-		display: none;
+		display: grid;
+		> * {
+			grid-row-start: 1;
+		}
 		& .dropdown {
 			> img {
-				display: none;
+				display: inline;
 			}
 		}
-		& .dropdown-content {
-			& .dropdown-item {
-				margin: 12px 0 12px 16px;
-			}
-		}
-	}
-}
-@media (min-width: 561px) {
-	nav {
+
 		& .dropdown-content {
 			/* background: var(--bg-gradient-bg); */
 			background: var(--bg-light);
@@ -210,7 +227,7 @@ nav {
 			position: absolute;
 			z-index: 1;
 			& .dropdown-item {
-				padding-bottom: 8px;
+				padding: 6px 0 8px 6px;
 				display: block;
 				position: relative;
 			}

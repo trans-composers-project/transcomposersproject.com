@@ -16,17 +16,17 @@ Our inaugural season will consist of three concerts in major cities across the U
 
 <article>
 
-### [Frequency Shift: Electroacoustic Work by Emerging Trans+ Voices](/calls-for-scores/#frequency-shift%3A-electroacoustic-work-by-emerging-trans%2B-voices)
+### [Trans Voices in Art Song](/calls-for-scores/#trans-voices-in-art-song)
 
-Our Philadelphia concert will feature Arcana Ensemble, a contemporary chamber ensemble with a strong track record of excellence in electroacoustic performance. The concert will be hosted by The Perch, a growing multi-use space for arts, education, and community that regularly attracts first-time audiences to its events.
+Our New York City Concert will feature soprano Dr. Carly Baron with pianist and Juilliard alum Ben Rieke. As a dedicated contemporary classical music performer, Carly has debuted roles with the English Touring Opera, the Live/Wire Opera Company, and Shenandoah Conservatory. Benjamin Rieke is a pianist specializing in contemporary music and a doctoral fellow at the Yale School of Music. This concert has been programmed in collaboration with St. Michael’s Episcopal Church, a congregation dedicated to supporting contemporary classical music and the wider LGBTQ+ community in New York City. Their Recital Hall has served as the recording site for multiple Grammy-nominated albums.
 
 </article>
 
 <article>
 
-### [Trans Voices in Art Song](/calls-for-scores/#trans-voices-in-art-song)
+### [Frequency Shift: Electroacoustic Work by Emerging Trans+ Voices](/calls-for-scores/#frequency-shift%3A-electroacoustic-work-by-emerging-trans%2B-voices)
 
-Our New York City Concert will feature soprano Dr. Carly Baron with pianist and Juilliard alum Ben Rieke. As a dedicated contemporary classical music performer, Carly has debuted roles with the English Touring Opera, the Live/Wire Opera Company, and Shenandoah Conservatory. Benjamin Rieke is a pianist specializing in contemporary music and a doctoral fellow at the Yale School of Music. This concert has been programmed in collaboration with St. Michael’s Episcopal Church, a congregation dedicated to supporting contemporary classical music and the wider LGBTQ+ community in New York City. Their Recital Hall has served as the recording site for multiple Grammy-nominated albums.
+Our Philadelphia concert will feature Arcana Ensemble, a contemporary chamber ensemble with a strong track record of excellence in electroacoustic performance. The concert will be hosted by The Perch, a growing multi-use space for arts, education, and community that regularly attracts first-time audiences to its events.
 
 </article>
 

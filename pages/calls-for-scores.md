@@ -17,7 +17,7 @@ Please see below for our currently open Calls for Scores. We are excited to revi
 
 <article>
 
-### [Trans Voices in Art Song](/concerts)
+### [Trans Voices in Art Song](/concerts/#trans-voices-in-art-song)
 
 **Applications Due:** January 3rd
 **Concert:** February 21st, 2027
@@ -41,7 +41,7 @@ This call for scores is for lyric soprano and piano, which will be programmed at
 
 Score submissions are always free.
 
-[Full application instructions here](https://drive.google.com/file/d/1PXvujCVz000l2PPJIJYVbshV-DzDsOW2/view).
+[Full application instructions here](https://drive.google.com/file/d/1aTPMFeQ5Ra5nBJte9M-IaGQPb64nU8cc/view).
 
 <form action="https://forms.gle/Dz1VYRj4CviLM5es8">
     <input class="highlit-button" type="submit" value="Apply" />
@@ -51,7 +51,7 @@ Score submissions are always free.
 
 <article>
 
-### [Frequency Shift: Electroacoustic Work by Emerging Trans+ Voices](/concerts)
+### [Frequency Shift: Electroacoustic Work by Emerging Trans+ Voices](/concerts/#frequency-shift%3A-electroacoustic-work-by-emerging-trans%2B-voices)
 
 **Applications Due:** January 16th, 2027
 **Concert:** February 26th. 2027
@@ -75,6 +75,8 @@ For this concert, we are also able to accept:
 - Works that incorporate projected media.
 
 Score submissions are always free.
+
+[Full application instructions here](https://drive.google.com/file/d/1PXvujCVz000l2PPJIJYVbshV-DzDsOW2/view).
 
 <form action="https://forms.gle/eYo5yrGDviFv64jS8">
     <input class="highlit-button" type="submit" value="Apply" />

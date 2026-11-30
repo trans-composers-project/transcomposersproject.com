@@ -4,20 +4,22 @@
     class="mailing-list-form"
 >
     <fieldset>
-        <legend>Want to stay in touch? Sign up for our mailing list!</legend>
+        <legend>Want to stay in touch? Join our mailing list!</legend>
         {%- comment %}<label for="entry.670320450">Email:</label><br>{%- endcomment %}
-        <input
-            class="textinput"
-            value=""
-            type="email"
-            name="entry.670320450"
-            autocomplete="email"
-            aria-label="Your email"
-            aria-disabled="false"
-            placeholder="Email (required)"
-            required
-            aria-required="true"
-        >
-        <input class="button submit" type="submit" value="Submit">
+        <div class="mailing-list-fields">
+            <input
+                class="textinput"
+                value=""
+                type="email"
+                name="entry.670320450"
+                autocomplete="email"
+                aria-label="Your email"
+                aria-disabled="false"
+                placeholder="Email (required)"
+                required
+                aria-required="true"
+            >
+            <input class="button submit" type="submit" value="Submit">
+        </div>
     </fieldset>
 </form>
